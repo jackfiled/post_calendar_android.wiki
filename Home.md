@@ -4,7 +4,7 @@
 
 ## 使用
 
-![主界面](picture/1.jpg)
+![主界面](picture/1.png)
 
 App共有四个主页面，分别是“课程表”，“DDL”，“SquidWard”和“我”四个界面。
 
@@ -23,7 +23,7 @@ App共有四个主页面，分别是“课程表”，“DDL”，“SquidWard�
 
 ### DDL
 
-![DDL](picture/3.jpg)
+![DDL](picture/3.png)
 
 DDL界面提供了一个具有基本功能的DDL管理系统，可以创建DDL、删除DDL、完成DDL等。
 
@@ -33,7 +33,7 @@ DDL界面提供了一个具有基本功能的DDL管理系统，可以创建DDL�
 
 点击右下角的悬浮按钮就可以进入创建DDL界面，
 
-![DDL创建](picture/2.jpg)
+![DDL创建](picture/2.png)
 
 点击结束日期和结束时间可以选择DDL的时间，再输入DDL标题即可创建DDL，DDL的详情是可选的。
 
@@ -44,7 +44,7 @@ DDL界面提供了一个具有基本功能的DDL管理系统，可以创建DDL�
 
 ### SquidWard
 
-![SquidWard](picture/5.jpg)
+![SquidWard](picture/5.png)
 
 该页面是[通知大全](https://squidward.top)的手机版，切换不同的分类查看DDL，点击即可查看对应DDL的相关详情。同时支持直接将上面显示的DDL加入前文所述的DDL管理系统，在需要添加的DDL事件上左划可以看见添加按钮。
 
@@ -52,7 +52,7 @@ DDL界面提供了一个具有基本功能的DDL管理系统，可以创建DDL�
 
 ### 我
 
-![我](picture/6.jpg)
+![我](picture/6.png)
 
 “我”界面目前主要有三个功能，第一是SquidWard界面的身份验证，第二是教务系统账号密码的绑定，第三是DDL系统的DDL管理。
 
